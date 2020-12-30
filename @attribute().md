@@ -31,3 +31,24 @@ class Ele extends HTMLElement {
 
 If you use decorator same code can be written like this. 
 Its splits camelcase `myAttribute` as `my-attribute`.
+
+```ts
+@customElement('app-root')
+class Ele extends HTMLElement {
+    @attibute() myAttribute = 'my local default value'
+
+    attributeChangedCallback(name: string, oldValue: string, newValue: string) {
+        // do something 
+        console.log(arguments)
+    }
+
+    valuesChangedCallback(type: 'property'|'attribute', name: string, oldValue: string, newValue: string) {
+        // do something 
+        console.log(arguments)
+    }
+
+    render() {
+        return 'magic';
+    }
+}
+```
