@@ -1,7 +1,7 @@
 This decorator help you listen for attribute changes and set this value to a property.
 Atm only two options:
-* `skipRender: boolean` setting this to false will prevent it from auto updateing if value is changed
-* `attribute: string` so property and attibute does not need to be the same
+* `skipRender: boolean` setting this to false will prevent it from auto updating if value is changed
+* `attribute: string` so property and attribute does not need to be the same
 
 ```ts
 @attribute(options: { skipRender?: boolean })
